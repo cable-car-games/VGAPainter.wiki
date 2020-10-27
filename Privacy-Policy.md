@@ -1,4 +1,4 @@
-VGAPainter only accesses images and files as needed by the user (via the File » Open..., File » Import » ... and Palette » Import... menus).
+VGAPainter only accesses images and files as needed by the user (via the File » Open..., File » Import » ... and other similar menu options).
 
 The data from these files are loaded until the application stops running or another file gets opened instead.
 
