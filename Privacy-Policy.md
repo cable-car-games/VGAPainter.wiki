@@ -7,4 +7,4 @@ Users may also seek more information about VGAPainter or log bugs and complaints
 Raresh Nistor\
 me@thegreatrazz.nz
 
-Last Updated: 22/02/2020 12:24 AM NZST
+Last Updated: 27/10/2020 7:05 PM NZST
